@@ -56,6 +56,8 @@
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://github.com/ardituran/hotel-planisphere-bdd-playwright-typescript">Automation portfolio</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/ardituran/k6-quickpizza-performance">Performance portfolio</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/idrisardi">LinkedIn</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="mailto:idris.ardi.qa@gmail.com">Email</a>
