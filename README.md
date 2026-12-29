@@ -54,10 +54,16 @@
 <p align="center">
   <a href="https://github.com/ardituran/idris-ardi-resume">Resume</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/ardituran/hotel-planisphere-bdd-playwright-typescript">Automation portfolio</a>
+  <a href="https://github.com/ardituran/hotel-planisphere-bdd-playwright-typescript">Playwright BDD portfolio</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/ardituran/k6-quickpizza-performance">Performance portfolio</a>
+  <a href="https://github.com/ardituran/kelasotomesyen-playwright">Playwright UI and API portfolio</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/ardituran/openweathermap-automation">Playwright API portfolio</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/ardituran/k6-quickpizza-performance">k6 performance portfolio</a>
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/idrisardi">LinkedIn</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="mailto:idris.ardi.qa@gmail.com">Email</a>
