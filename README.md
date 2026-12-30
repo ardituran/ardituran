@@ -34,6 +34,19 @@
   Playwright, Maestro, and k6 are part of my learning too. They just do not have icons here.
 </p>
 
+<h3 align="center">GitHub stats</h3>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardituran/ardituran/ardituran/chore/stats-output/github-stats-dark.svg" />
+    <img alt="Idris Ardi GitHub stats" src="https://raw.githubusercontent.com/ardituran/ardituran/ardituran/chore/stats-output/github-stats.svg" width="390" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardituran/ardituran/ardituran/chore/stats-output/top-languages-dark.svg" />
+    <img alt="Top languages" src="https://raw.githubusercontent.com/ardituran/ardituran/ardituran/chore/stats-output/top-languages.svg" width="390" />
+  </picture>
+</p>
+
 <h3 align="center">Contribution snake</h3>
 
 <p align="center">
