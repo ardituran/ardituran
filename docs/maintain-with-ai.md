@@ -70,6 +70,7 @@ Do not commit until I say "oke".
 | The banner and the Pac-Man image | `assets/banner.svg`, `assets/pacman.svg` |
 | The snake schedule | `.github/workflows/snake.yml` |
 | The credential check | `tools/check-no-secrets.sh` |
+| Repo overview, limits, and FAQ | `docs/repo-card.md` |
 
 ## 5. Check before commit
 
