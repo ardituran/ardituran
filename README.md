@@ -7,6 +7,10 @@
 </p>
 
 <p align="center">
+  Based in Indonesia (UTC+7, WIB) &middot; Open to remote roles
+</p>
+
+<p align="center">
   <img src="assets/pacman.svg" alt="Pac-Man eating dots" width="360" />
 </p>
 
@@ -32,6 +36,38 @@
 
 <p align="center">
   Playwright, Maestro, and k6 are part of my learning too. They just do not have icons here.
+</p>
+
+<h3 align="center">Selected projects</h3>
+
+| Project | What it shows | Stack |
+| --- | --- | --- |
+| [hotel-planisphere-bdd-playwright-typescript](https://github.com/ardituran/hotel-planisphere-bdd-playwright-typescript) | BDD suite with Gherkin features, page objects, Allure report, and weekly CI | Playwright, TypeScript, Gherkin, Allure |
+| [kelasotomesyen-playwright](https://github.com/ardituran/kelasotomesyen-playwright) | UI flows, API seeding, custom datepicker, and negative cases | Playwright, TypeScript |
+| [openweathermap-automation](https://github.com/ardituran/openweathermap-automation) | Contract tests, deterministic fixtures, and a separate live suite | Playwright, JavaScript |
+| [k6-quickpizza-performance](https://github.com/ardituran/k6-quickpizza-performance) | Smoke, negative cases, and load thresholds | k6, JavaScript |
+
+<h3 align="center">Proof in numbers</h3>
+
+<p align="center">
+  Numbers from my six months on the GovTech Procurement project in 2026.<br />
+  <strong>214</strong> test cases written in Squash TM<br />
+  <strong>36</strong> JIRA QA sub-tests owned<br />
+  <strong>18</strong> defects reported in JIRA<br />
+  <strong>132</strong> test cases drafted by Multica agents
+</p>
+
+<h3 align="center">How I test</h3>
+
+1. Read the requirement and list what is unclear before writing a test case.
+2. Write test cases from the requirement or acceptance criteria, in Gherkin or clear steps.
+3. Test web, mobile, and API flows, then check the data behind them with SQL.
+4. Report each defect with clear reproduction steps, then retest the fix.
+
+<h3 align="center">AI-assisted QA</h3>
+
+<p align="justify">
+  Since August 2026 I design the instructions and skills behind QA agents in Multica. Those agents read requirements, draft and review test cases, and run execution.
 </p>
 
 <h3 align="center">GitHub stats</h3>
@@ -61,16 +97,6 @@
 <p align="center">
   <a href="https://github.com/ardituran/idris-ardi-resume">Resume</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/ardituran/hotel-planisphere-bdd-playwright-typescript">Playwright BDD portfolio</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/ardituran/kelasotomesyen-playwright">Playwright UI and API portfolio</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/ardituran/openweathermap-automation">Playwright API portfolio</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://github.com/ardituran/k6-quickpizza-performance">k6 performance portfolio</a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/idrisardi">LinkedIn</a>
   &nbsp;&nbsp;|&nbsp;&nbsp;
   <a href="mailto:idris.ardi.qa@gmail.com">Email</a>
