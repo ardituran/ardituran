@@ -67,7 +67,7 @@
 <h3 align="center">AI-assisted QA</h3>
 
 <p align="justify">
-  Since August 2026 I design the instructions and skills behind QA agents in Multica. Those agents read requirements, draft and review test cases, and run execution. An example skill, prompt, and workflow guide is in [qa-agent-example](https://github.com/ardituran/qa-agent-example).
+  Since August 2026 I design the instructions and skills behind QA agents in Multica. Those agents read requirements, draft and review test cases, and run execution. An example skill, prompt, and sample output is in [qa-agent-example](https://github.com/ardituran/qa-agent-example).
 </p>
 
 <h3 align="center">GitHub stats</h3>
