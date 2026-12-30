@@ -69,6 +69,7 @@ Do not commit until I say "oke".
 | Text, badges, links | `README.md` |
 | The banner and the Pac-Man image | `assets/banner.svg`, `assets/pacman.svg` |
 | The snake schedule | `.github/workflows/snake.yml` |
+| The GitHub stats images | `.github/workflows/stats.yml`, `tools/generate-stats.mjs` |
 | The credential check | `tools/check-no-secrets.sh` |
 | Repo overview, limits, and FAQ | `docs/repo-card.md` |
 
