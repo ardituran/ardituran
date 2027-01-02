@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="399" height="199" rx="10" fill="none" stroke="#30363d" stroke-width="1" />
+  <defs><clipPath id="bar"><rect x="20" y="48" width="360" height="10" rx="5" /></clipPath></defs>
+  <text x="20" y="34" font-size="16" font-weight="600" fill="#e6edf3">Top languages</text>
+  <rect x="20" y="48" width="360" height="10" rx="5" fill="#21262d" />
+  <g clip-path="url(#bar)">
+  <rect x="20.00" y="48" width="165.68" height="10" fill="#3178c6" />
+  <rect x="185.68" y="48" width="126.80" height="10" fill="#f1e05a" />
+  <rect x="312.49" y="48" width="48.78" height="10" fill="#89e051" />
+  <rect x="361.26" y="48" width="13.50" height="10" fill="#5b2063" />
+  <rect x="374.77" y="48" width="5.23" height="10" fill="#e34c26" />
+  </g>
+  <circle cx="25" cy="88" r="5" fill="#3178c6" />
+  <text x="38" y="92" font-size="13" fill="#e6edf3">TypeScript</text>
+  <text x="195" y="92" font-size="13" text-anchor="end" fill="#8b949e">46.0%</text>
+  <circle cx="215" cy="88" r="5" fill="#f1e05a" />
+  <text x="228" y="92" font-size="13" fill="#e6edf3">JavaScript</text>
+  <text x="385" y="92" font-size="13" text-anchor="end" fill="#8b949e">35.2%</text>
+  <circle cx="25" cy="120" r="5" fill="#89e051" />
+  <text x="38" y="124" font-size="13" fill="#e6edf3">Shell</text>
+  <text x="195" y="124" font-size="13" text-anchor="end" fill="#8b949e">13.5%</text>
+  <circle cx="215" cy="120" r="5" fill="#5b2063" />
+  <text x="228" y="124" font-size="13" fill="#e6edf3">Gherkin</text>
+  <text x="385" y="124" font-size="13" text-anchor="end" fill="#8b949e">3.8%</text>
+  <circle cx="25" cy="152" r="5" fill="#e34c26" />
+  <text x="38" y="156" font-size="13" fill="#e6edf3">HTML</text>
+  <text x="195" y="156" font-size="13" text-anchor="end" fill="#8b949e">1.5%</text>
+</svg>

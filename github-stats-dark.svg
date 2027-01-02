@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200" role="img" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <rect x="0.5" y="0.5" width="399" height="199" rx="10" fill="none" stroke="#30363d" stroke-width="1" />
+  <text x="20" y="34" font-size="16" font-weight="600" fill="#e6edf3">Idris Ardi GitHub stats</text>
+  <text x="20" y="76" font-size="11" letter-spacing="0.4" fill="#8b949e">TOTAL STARS</text>
+  <text x="20" y="98" font-size="22" font-weight="600" fill="#e6edf3">0</text>
+  <text x="210" y="76" font-size="11" letter-spacing="0.4" fill="#8b949e">FOLLOWERS</text>
+  <text x="210" y="98" font-size="22" font-weight="600" fill="#e6edf3">1</text>
+  <text x="20" y="122" font-size="11" letter-spacing="0.4" fill="#8b949e">TOTAL COMMITS</text>
+  <text x="20" y="144" font-size="22" font-weight="600" fill="#e6edf3">334</text>
+  <text x="210" y="122" font-size="11" letter-spacing="0.4" fill="#8b949e">TOTAL PULL REQUESTS</text>
+  <text x="210" y="144" font-size="22" font-weight="600" fill="#e6edf3">144</text>
+  <text x="20" y="168" font-size="11" letter-spacing="0.4" fill="#8b949e">TOTAL ISSUES</text>
+  <text x="20" y="190" font-size="22" font-weight="600" fill="#e6edf3">0</text>
+  <text x="210" y="168" font-size="11" letter-spacing="0.4" fill="#8b949e">PUBLIC REPOSITORIES</text>
+  <text x="210" y="190" font-size="22" font-weight="600" fill="#e6edf3">7</text>
+</svg>
